@@ -1,5 +1,6 @@
 # Development environment
-.claude
+.claude/*
+!.claude/skills/
 .vagrant
 tmp
 prompts
