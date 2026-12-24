@@ -263,7 +263,7 @@ class ArangoNetworkTopologyRepository(NetworkTopologyRepository):
             RETURN doc
         """
 
-        results = self._db.aql.execute(  # nosemgrep: sqlalchemy-execute-raw-query  # type: ignore[misc]
+        results = self._db.aql.execute(  # nosemgrep: sqlalchemy-execute-raw-query
             query, bind_vars={"domain_name": domain_name}
         )
 
@@ -313,7 +313,7 @@ class ArangoNetworkTopologyRepository(NetworkTopologyRepository):
             RETURN doc
         """
 
-        results = self._db.aql.execute(  # nosemgrep: sqlalchemy-execute-raw-query  # type: ignore[misc]
+        results = self._db.aql.execute(  # nosemgrep: sqlalchemy-execute-raw-query
             query, bind_vars={"target_ip": target_ip}
         )
 
