@@ -8,7 +8,7 @@ PLAYBOOK = 'infrastructure/ansible/playbook-development.yml'.freeze
 
 Vagrant.configure(VAGRANTFILE_API_VERSION) do |config|
   config.ssh.extra_args = ["-t", "cd /vagrant; bash --login"]
-  config.vm.define 'development' do |development|
+  config.vm.define 'development', primary: true do |development|
     development.vm.provision 'shell', privileged: true, run: 'always', inline: <<-SHELL
       chgrp vagrant /var/run/docker.sock
     SHELL
